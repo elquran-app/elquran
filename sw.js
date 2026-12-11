@@ -313,8 +313,16 @@ function networkFirst(req) {
   });
 }
 
+function adhanHref(req) {
+  var scope = new URL(self.registration.scope);
+  var p = new URL(req.url).pathname;
+  var base = scope.pathname;
+  var rel = p.indexOf(base) === 0 ? p.slice(base.length) : p.replace(/^\//, '');
+  return new URL(rel, scope).href;
+}
+
 function adhanFromCache(req) {
-  var key = new URL(req.url).pathname.replace(/^\//, '');
+  var key = adhanHref(req);
   return caches.match(key).then(function (hit) {
     if (!hit) {
       return fetch(key).then(function (res) {
