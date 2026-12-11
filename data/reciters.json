@@ -1,0 +1,2654 @@
+[
+ {
+  "code": "abdulbasit-abdulsamad/r1",
+  "name": "عبدالباسط عبدالصمد",
+  "latin": "",
+  "style": "mujawwad",
+  "timings": true,
+  "base": "https://server7.mp3quran.net/basit/Almusshaf-Al-Mojawwad/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "عبدالباسط عبدالصمد",
+  "photo": "icons/r/23.jpg",
+  "photoLic": "Public domain",
+  "photoBy": "غير معروف (مجلة الإذاعة المصرية، ١٩٥٥)",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Abdel_Basit_Abdel_Samad_1955.png"
+ },
+ {
+  "code": "abdulbasit-abdulsamad/r3",
+  "name": "عبدالباسط عبدالصمد",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server7.mp3quran.net/basit/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "عبدالباسط عبدالصمد",
+  "photo": "icons/r/23.jpg",
+  "photoLic": "Public domain",
+  "photoBy": "غير معروف (مجلة الإذاعة المصرية، ١٩٥٥)",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Abdel_Basit_Abdel_Samad_1955.png"
+ },
+ {
+  "code": "muhammad-minshawi/r1",
+  "name": "محمد صديق المنشاوي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server10.mp3quran.net/minsh/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "محمد صديق المنشاوي",
+  "photo": "icons/r/01.jpg",
+  "photoLic": "Public domain",
+  "photoBy": "Unknown authorUnknown author",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Elminshwey.jpg"
+ },
+ {
+  "code": "muhammad-minshawi/r2",
+  "name": "محمد صديق المنشاوي",
+  "latin": "",
+  "style": "mujawwad",
+  "timings": true,
+  "base": "https://server10.mp3quran.net/minsh/Almusshaf-Al-Mojawwad/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "محمد صديق المنشاوي",
+  "photo": "icons/r/01.jpg",
+  "photoLic": "Public domain",
+  "photoBy": "Unknown authorUnknown author",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Elminshwey.jpg"
+ },
+ {
+  "code": "mahmoud-husary/r1",
+  "name": "محمود خليل الحصري",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server13.mp3quran.net/husr/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "محمود خليل الحصري",
+  "photo": "icons/r/02.jpg",
+  "photoLic": "Public domain",
+  "photoBy": "Zubairkhan1",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Hussary.jpg"
+ },
+ {
+  "code": "mustafa-ismail/r1",
+  "name": "مصطفى إسماعيل",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/mustafa/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "مصطفى إسماعيل",
+  "photo": "icons/r/24.jpg",
+  "photoLic": "Public domain",
+  "photoBy": "غير معروف",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Mustafa_Ismail_(1).jpg"
+ },
+ {
+  "code": "muhammad-tablawi/r1",
+  "name": "محمد الطبلاوي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server12.mp3quran.net/tblawi/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "محمد الطبلاوي",
+  "motif": 4
+ },
+ {
+  "code": "mahmoud-banna/r1",
+  "name": "محمود علي البنا",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/bna/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "محمود علي البنا",
+  "photo": "icons/r/25.jpg",
+  "photoLic": "Public domain",
+  "photoBy": "غير معروف",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:President_Sadat_welcomes_Sheikh_Mahmoud_Ali_al-Banna_at_a_religious_celebration.jpg"
+ },
+ {
+  "code": "ali-souissi/r1",
+  "name": "علي حجاج السويسي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server9.mp3quran.net/hajjaj/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "علي حجاج السويسي",
+  "photo": "icons/p/31.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%B9%D9%84%D9%8A%20%D8%AD%D8%AC%D8%A7%D8%AC%20%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3%D9%8A.jpg"
+ },
+ {
+  "code": "mishary-alafasy/r1",
+  "name": "مشاري العفاسي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/afs/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "مشاري العفاسي",
+  "photo": "icons/r/04.jpg",
+  "photoLic": "Copyrighted free use",
+  "photoBy": "http://quranic.ru/",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%88%D0%B0%D1%80%D0%B8_%D0%A0%D0%B0%D1%88%D0%B8%D0%B4.jpg"
+ },
+ {
+  "code": "abdulrahman-sudais/r1",
+  "name": "عبدالرحمن السديس",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server11.mp3quran.net/sds/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "عبدالرحمن السديس",
+  "photo": "icons/r/26.jpg",
+  "photoLic": "GODL-India",
+  "photoBy": "Prime Minister's Office, India",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Abdul-Rahman_Al-Sudais_(Cropped,_2011).jpg"
+ },
+ {
+  "code": "saad-ghamdi/r1",
+  "name": "سعد الغامدي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server7.mp3quran.net/s_gmd/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "سعد الغامدي",
+  "photo": "icons/r/06.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "الشيخ هيثم الدخين",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Saad_al_Ghamdi.jpg"
+ },
+ {
+  "code": "maher-muaiqly/r1",
+  "name": "ماهر المعيقلي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server12.mp3quran.net/maher/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "ماهر المعيقلي",
+  "photo": "icons/r/07.jpg",
+  "photoLic": "CC BY-SA 3.0",
+  "photoBy": "وليد أيوب",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Maher_Al_Mueaqly.png"
+ },
+ {
+  "code": "ahmad-ajmi/r1",
+  "name": "أحمد بن علي العجمي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server10.mp3quran.net/ajm/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "أحمد بن علي العجمي",
+  "photo": "icons/r/27.jpg",
+  "photoLic": "CC BY-SA 3.0",
+  "photoBy": "أحمد زين",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Ahmad_bin_Ali_Al-Ajmi.png"
+ },
+ {
+  "code": "yasser-dosari/r1",
+  "name": "ياسر الدوسري",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server11.mp3quran.net/yasser/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "ياسر الدوسري",
+  "photo": "icons/r/08.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "MAL MALDIVE",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Yasser_Al-Dosari_(cropped).jpg"
+ },
+ {
+  "code": "ali-hudhaifi/r1",
+  "name": "علي بن عبدالرحمن الحذيفي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server9.mp3quran.net/hthfi/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "علي بن عبدالرحمن الحذيفي",
+  "photo": "icons/r/38.jpg",
+  "photoLic": "CC BY 3.0",
+  "photoBy": "آيات",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Ali_al-Hudhayfi.jpg"
+ },
+ {
+  "code": "saud-shuraim/r1",
+  "name": "سعود الشريم",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server7.mp3quran.net/shur/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "سعود الشريم",
+  "photo": "icons/r/09.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "Sobi2203",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Saud_Shuraim_doing_the_Khutbah.png"
+ },
+ {
+  "code": "khalid-jalil/r1",
+  "name": "خالد الجليل",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server10.mp3quran.net/jleel/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "خالد الجليل",
+  "photo": "icons/p/16.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D9%84.jpg"
+ },
+ {
+  "code": "abdullah-juhani/r1",
+  "name": "عبدالله عواد الجهني",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server13.mp3quran.net/jhn/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "عبدالله عواد الجهني",
+  "photo": "icons/r/28.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "الشيخ هيثم الدخين",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Abdullah_Al_Juhany_(Cropped).png"
+ },
+ {
+  "code": "muhammad-ayyub/r1",
+  "name": "محمد أيوب",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/ayyub/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": true,
+  "label": "محمد أيوب",
+  "photo": "icons/p/36.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%85%D8%AD%D9%85%D8%AF%20%D8%A3%D9%8A%D9%88%D8%A8.jpg"
+ },
+ {
+  "code": "ahmad-hawashi/r1",
+  "name": "أحمد الحواشي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server11.mp3quran.net/hawashi/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "أحمد الحواشي",
+  "photo": "icons/r/10.jpg",
+  "photoLic": "CC BY-SA 2.0",
+  "photoBy": "aiman_titi",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Alhawashi.jpg"
+ },
+ {
+  "code": "ahmad-suwailem/r1",
+  "name": "أحمد السويلم",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server14.mp3quran.net/swlim/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "أحمد السويلم",
+  "motif": 7
+ },
+ {
+  "code": "ahmad-nufais/r1",
+  "name": "أحمد النفيس",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/nufais/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "أحمد النفيس",
+  "photo": "icons/p/01.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D9%86%D9%81%D9%8A%D8%B3.jpg"
+ },
+ {
+  "code": "ahmad-tarabulsi/r2",
+  "name": "أحمد خضر الطرابلسي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server10.mp3quran.net/trabulsi/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "أحمد خضر الطرابلسي",
+  "photo": "icons/p/02.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%A3%D8%AD%D9%85%D8%AF%20%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3%D9%8A.jpg"
+ },
+ {
+  "code": "ahmad-shaheen/r1",
+  "name": "أحمد خليل شاهين",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/shaheen/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "أحمد خليل شاهين",
+  "photo": "icons/p/03.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%A3%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%8A%D9%84%20%D8%B4%D8%A7%D9%87%D9%8A%D9%86.jpg"
+ },
+ {
+  "code": "ahmad-deeban/r1",
+  "name": "أحمد ديبان",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/deban/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "أحمد ديبان",
+  "motif": 10
+ },
+ {
+  "code": "ahmad-saber/r1",
+  "name": "أحمد صابر",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/saber/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "أحمد صابر",
+  "photo": "icons/p/04.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%A3%D8%AD%D9%85%D8%AF%20%D8%B5%D8%A7%D8%A8%D8%B1.jpg"
+ },
+ {
+  "code": "ahmad-amer/r1",
+  "name": "أحمد عامر",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server10.mp3quran.net/Aamer/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "أحمد عامر",
+  "photo": "icons/p/05.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%A3%D8%AD%D9%85%D8%AF%20%D8%B9%D8%A7%D9%85%D8%B1.jpg"
+ },
+ {
+  "code": "ahmad-masarawi/r1",
+  "name": "أحمد عيسى المعصراوي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/a_maasaraawi/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "أحمد عيسى المعصراوي",
+  "photo": "icons/r/39.jpg",
+  "photoLic": "CC BY 3.0",
+  "photoBy": "Alhidaya Croydon",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Ahmed_elmasrwy.png"
+ },
+ {
+  "code": "ahmad-naina/r1",
+  "name": "أحمد نعينع",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server11.mp3quran.net/ahmad_nu/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "أحمد نعينع",
+  "photo": "icons/r/11.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "NeinaaQari",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:DrAhmedNeinaa.jpg"
+ },
+ {
+  "code": "akram-alaqmi/r1",
+  "name": "أكرم العلاقمي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server9.mp3quran.net/akrm/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "أكرم العلاقمي",
+  "photo": "icons/p/06.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%A3%D9%83%D8%B1%D9%85%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D9%85%D9%8A.jpg"
+ },
+ {
+  "code": "anas-emadi/r1",
+  "name": "أنس العمادي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/a_alemadi/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "أنس العمادي",
+  "motif": 14
+ },
+ {
+  "code": "ayman-rushdi-swaid/r1",
+  "name": "أيمن رشدي سويد",
+  "latin": "",
+  "style": "muallim",
+  "timings": false,
+  "base": "https://server15.mp3quran.net/a-rushdi/Almusshaf-Al-Mo-lim/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "أيمن رشدي سويد",
+  "photo": "icons/r/29.jpg",
+  "photoLic": "Public domain",
+  "photoBy": "propagerlislam.net",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Aymen_souaid.jpg"
+ },
+ {
+  "code": "ibrahim-akhdar/r1",
+  "name": "إبراهيم الأخضر",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/akdr/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "إبراهيم الأخضر",
+  "photo": "icons/p/07.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1.jpg"
+ },
+ {
+  "code": "ibrahim-jormy/r1",
+  "name": "إبراهيم الجرمي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server11.mp3quran.net/jormy/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "إبراهيم الجرمي",
+  "photo": "icons/p/08.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20%D8%A7%D9%84%D8%AC%D8%B1%D9%85%D9%8A.jpg"
+ },
+ {
+  "code": "ibrahim-dosari/r2",
+  "name": "إبراهيم الدوسري",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server10.mp3quran.net/ibrahim_dosri/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "إبراهيم الدوسري",
+  "photo": "icons/p/09.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20%D8%A7%D9%84%D8%AF%D9%88%D8%B3%D8%B1%D9%8A.jpg"
+ },
+ {
+  "code": "ibrahim-shahri/r1",
+  "name": "إبراهيم الشهري",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/Ibrahim-Al-Shahri/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "إبراهيم الشهري",
+  "motif": 4
+ },
+ {
+  "code": "ibrahim-asiri/r1",
+  "name": "إبراهيم العسيري",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/3siri/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "إبراهيم العسيري",
+  "photo": "icons/p/10.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20%D8%A7%D9%84%D8%B9%D8%B3%D9%8A%D8%B1%D9%8A.jpg"
+ },
+ {
+  "code": "idrees-abkar/r1",
+  "name": "إدريس أبكر",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/abkr/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "إدريس أبكر",
+  "photo": "icons/p/11.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%A5%D8%AF%D8%B1%D9%8A%D8%B3%20%D8%A3%D8%A8%D9%83%D8%B1.jpg"
+ },
+ {
+  "code": "zain-ahmad/r1",
+  "name": "الزين محمد أحمد",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server9.mp3quran.net/alzain/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "الزين محمد أحمد",
+  "photo": "icons/r/12.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "Hammam haom",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B2%D9%8A%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF.png"
+ },
+ {
+  "code": "badr-turki/r1",
+  "name": "بدر التركي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server10.mp3quran.net/bader/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "بدر التركي",
+  "photo": "icons/r/13.jpg",
+  "photoLic": "CC0",
+  "photoBy": "Abo.ibrahim0",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Photo_of_badr_al-turki_in_2023.jpg"
+ },
+ {
+  "code": "bandar-baleela/r1",
+  "name": "بندر بليله",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/balilah/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "بندر بليله",
+  "photo": "icons/r/14.jpg",
+  "photoLic": "CC BY-SA 3.0",
+  "photoBy": "محبين يحيى الزعبي",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Bandar_Baleela.jpg"
+ },
+ {
+  "code": "peshawa-kurdi/r1",
+  "name": "بيشه وا قادر الكردي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/peshawa/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "بيشه وا قادر الكردي",
+  "photo": "icons/p/12.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%A8%D9%8A%D8%B4%D9%87%20%D9%88%D8%A7%20%D9%82%D8%A7%D8%AF%D8%B1%20%D8%A7%D9%84%D9%83%D8%B1%D8%AF%D9%8A.jpg"
+ },
+ {
+  "code": "tawfeeq-sayegh/r1",
+  "name": "توفيق الصايغ",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/twfeeq/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "توفيق الصايغ",
+  "photo": "icons/p/13.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%AA%D9%88%D9%81%D9%8A%D9%82%20%D8%A7%D9%84%D8%B5%D8%A7%D9%8A%D8%BA.jpg"
+ },
+ {
+  "code": "jamal-abdullah/r1",
+  "name": "جمال شاكر عبدالله",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/jamal/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "جمال شاكر عبدالله",
+  "motif": 12
+ },
+ {
+  "code": "jamaan-osaimi/r1",
+  "name": "جمعان العصيمي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/jaman/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "جمعان العصيمي",
+  "photo": "icons/p/14.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%AC%D9%85%D8%B9%D8%A7%D9%86%20%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A.jpg"
+ },
+ {
+  "code": "junaid-abdullah/r1",
+  "name": "جنيد آدم عبدالله",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/J-Abdullah/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "جنيد آدم عبدالله",
+  "motif": 10
+ },
+ {
+  "code": "hatem-waer/r1",
+  "name": "حاتم فريد الواعر",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server11.mp3quran.net/hatem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "حاتم فريد الواعر",
+  "photo": "icons/p/15.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%AD%D8%A7%D8%AA%D9%85%20%D9%81%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D9%88%D8%A7%D8%B9%D8%B1.jpg"
+ },
+ {
+  "code": "hassan-daghriri/r1",
+  "name": "حسن الدغريري",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/H-Aldaghriri/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "حسن الدغريري",
+  "motif": 1
+ },
+ {
+  "code": "hassan-saleh/r1",
+  "name": "حسن صالح",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/h_saleh/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "حسن صالح",
+  "motif": 9
+ },
+ {
+  "code": "khalid-ziyadi/r1",
+  "name": "خالد الزيادي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/K-Alzadi/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "خالد الزيادي",
+  "motif": 14
+ },
+ {
+  "code": "khalid-qahtani/r1",
+  "name": "خالد القحطاني",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server10.mp3quran.net/qht/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "خالد القحطاني",
+  "photo": "icons/p/17.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A7%D9%84%D9%82%D8%AD%D8%B7%D8%A7%D9%86%D9%8A.jpg"
+ },
+ {
+  "code": "khalid-mohanna/r1",
+  "name": "خالد المهنا",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server11.mp3quran.net/mohna/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "خالد المهنا",
+  "photo": "icons/r/30.jpg",
+  "photoLic": "CC BY 4.0",
+  "photoBy": "Lectures from Al-Masjid Al-Haram",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Khalid_al-Muhanna.png"
+ },
+ {
+  "code": "khalid-abdulkafi/r1",
+  "name": "خالد عبدالكافي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server11.mp3quran.net/kafi/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "خالد عبدالكافي",
+  "motif": 5
+ },
+ {
+  "code": "khalid-mohammadi/r1",
+  "name": "خالد كريم محمدي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/kh_mohammadi/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "خالد كريم محمدي",
+  "motif": 15
+ },
+ {
+  "code": "khalifa-tunaiji/r1",
+  "name": "خليفة الطنيجي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server12.mp3quran.net/tnjy/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "خليفة الطنيجي",
+  "photo": "icons/p/18.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%AE%D9%84%D9%8A%D9%81%D8%A9%20%D8%A7%D9%84%D8%B7%D9%86%D9%8A%D8%AC%D9%8A.jpg"
+ },
+ {
+  "code": "dawood-hamza/r1",
+  "name": "داود حمزة",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server9.mp3quran.net/hamza/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "داود حمزة",
+  "photo": "icons/p/19.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%AF%D8%A7%D9%88%D8%AF%20%D8%AD%D9%85%D8%B2%D8%A9.jpg"
+ },
+ {
+  "code": "rami-duais/r1",
+  "name": "رامي الدعيس",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/rami/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "رامي الدعيس",
+  "motif": 13
+ },
+ {
+  "code": "raad-kurdi/r1",
+  "name": "رعد محمد الكردي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/kurdi/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "رعد محمد الكردي",
+  "photo": "icons/r/35.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "Radi omar",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Raad_Mohammad_Al_Kurdi.png"
+ },
+ {
+  "code": "zaki-daghistani/r1",
+  "name": "زكي داغستاني",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server9.mp3quran.net/zaki/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "زكي داغستاني",
+  "photo": "icons/p/20.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%B2%D9%83%D9%8A%20%D8%AF%D8%A7%D8%BA%D8%B3%D8%AA%D8%A7%D9%86%D9%8A.jpg"
+ },
+ {
+  "code": "saad-muqrin/r1",
+  "name": "سعد المقرن",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/saad/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "سعد المقرن",
+  "motif": 5
+ },
+ {
+  "code": "salman-siddiq/r1",
+  "name": "سلمان الصديق",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/s_sadeiq/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "سلمان الصديق",
+  "motif": 12
+ },
+ {
+  "code": "sahl-yassin/r1",
+  "name": "سهل ياسين",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/shl/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "سهل ياسين",
+  "photo": "icons/p/21.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%B3%D9%87%D9%84%20%D9%8A%D8%A7%D8%B3%D9%8A%D9%86.jpg"
+ },
+ {
+  "code": "sayed-hashemi/r1",
+  "name": "سيد أحمد هاشمي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/s_hashemi/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "سيد أحمد هاشمي",
+  "motif": 2
+ },
+ {
+  "code": "sayed-ramadan/r1",
+  "name": "سيد رمضان",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server12.mp3quran.net/sayed/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "سيد رمضان",
+  "photo": "icons/p/22.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%B3%D9%8A%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86.jpg"
+ },
+ {
+  "code": "abubakr-shatri/r1",
+  "name": "شيخ أبو بكر الشاطري",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server11.mp3quran.net/shatri/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "شيخ أبو بكر الشاطري",
+  "photo": "icons/p/23.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%B4%D9%8A%D8%AE%20%D8%A3%D8%A8%D9%88%20%D8%A8%D9%83%D8%B1%20%D8%A7%D9%84%D8%B4%D8%A7%D8%B7%D8%B1%D9%8A.jpg"
+ },
+ {
+  "code": "shirzad-taher/r1",
+  "name": "شيرزاد عبدالرحمن طاهر",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server12.mp3quran.net/taher/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "شيرزاد عبدالرحمن طاهر",
+  "photo": "icons/r/40.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "Sherzaad1",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:الشيخ_المقرئ_شيرزاد_عبدالرحمن_طاهر_الأمين_العام_لمجمع_القران_الكريم_بالشارقة.jpg"
+ },
+ {
+  "code": "saber-abdulhakam/r1",
+  "name": "صابر عبدالحكم",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server12.mp3quran.net/hkm/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "صابر عبدالحكم",
+  "motif": 15
+ },
+ {
+  "code": "saber-abdulhakam/r2",
+  "name": "صابر عبدالحكم",
+  "latin": "",
+  "style": "murattal",
+  "timings": false,
+  "base": "https://server16.mp3quran.net/The-ten-readings/Rewayat-Hafs-A-n-Assem/Sabdulhakam/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "صابر عبدالحكم",
+  "motif": 15
+ },
+ {
+  "code": "saber-abdulhakam/r5",
+  "name": "صابر عبدالحكم",
+  "latin": "",
+  "style": "mujawwad",
+  "timings": false,
+  "base": "https://server16.mp3quran.net/The-ten-readings/Hafs-A-n-Asim-Madd/Sabdulhakam/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "صابر عبدالحكم",
+  "motif": 15
+ },
+ {
+  "code": "saber-abdulhakam/r6",
+  "name": "صابر عبدالحكم",
+  "latin": "",
+  "style": "muallim",
+  "timings": false,
+  "base": "https://server16.mp3quran.net/The-ten-readings/Hafs-A-n-Asim-Qasr/Sabdulhakam/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "صابر عبدالحكم",
+  "motif": 15
+ },
+ {
+  "code": "saleh-shamrani/r1",
+  "name": "صالح الشمراني",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/shamrani/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "صالح الشمراني",
+  "motif": 14
+ },
+ {
+  "code": "saleh-sahood/r1",
+  "name": "صالح الصاهود",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/sahood/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "صالح الصاهود",
+  "motif": 12
+ },
+ {
+  "code": "saleh-quraishi/r1",
+  "name": "صالح القريشي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/s_alquraishi/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "صالح القريشي",
+  "motif": 5
+ },
+ {
+  "code": "saleh-habdan/r1",
+  "name": "صالح الهبدان",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/habdan/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "صالح الهبدان",
+  "photo": "icons/p/24.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%B5%D8%A7%D9%84%D8%AD%20%D8%A7%D9%84%D9%87%D8%A8%D8%AF%D8%A7%D9%86.jpg"
+ },
+ {
+  "code": "salah-budair/r1",
+  "name": "صلاح البدير",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/s_bud/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "صلاح البدير",
+  "photo": "icons/r/15.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "Salah Al Budair",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Salah_Ibn_Mohammed_Al_Budair.jpg"
+ },
+ {
+  "code": "salah-hashim/r1",
+  "name": "صلاح الهاشم",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server12.mp3quran.net/salah_hashim_m/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "صلاح الهاشم",
+  "photo": "icons/p/25.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%B5%D9%84%D8%A7%D8%AD%20%D8%A7%D9%84%D9%87%D8%A7%D8%B4%D9%85.jpg"
+ },
+ {
+  "code": "salah-bukhatir/r1",
+  "name": "صلاح بو خاطر",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/bu_khtr/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "صلاح بو خاطر",
+  "photo": "icons/p/26.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%B5%D9%84%D8%A7%D8%AD%20%D8%A8%D9%88%20%D8%AE%D8%A7%D8%B7%D8%B1.jpg"
+ },
+ {
+  "code": "adel-kalbani/r1",
+  "name": "عادل الكلباني",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/a_klb/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عادل الكلباني",
+  "photo": "icons/r/16.jpg",
+  "photoLic": "CC BY-SA 3.0",
+  "photoBy": "I3bdulghani",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kalbani.jpg"
+ },
+ {
+  "code": "adel-rayyan/r1",
+  "name": "عادل ريان",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/ryan/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عادل ريان",
+  "photo": "icons/r/17.jpg",
+  "photoLic": "CC BY-SA 3.0",
+  "photoBy": "User:أبو عبيد الحضرمي",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%B9%D8%A7%D8%AF%D9%84_%D8%B1%D9%8A%D8%A7%D9%86_2013-11-02_16-56.jpg"
+ },
+ {
+  "code": "asim-luhaidan/r1",
+  "name": "عاصم اللحیدان",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server7.mp3quran.net/asim/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عاصم اللحیدان",
+  "motif": 3
+ },
+ {
+  "code": "abdulelah-aoun/r1",
+  "name": "عبدالإله بن عون",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/a_binaoun/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالإله بن عون",
+  "motif": 6
+ },
+ {
+  "code": "abdulbari-thubaiti/r1",
+  "name": "عبدالبارئ الثبيتي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/thubti/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالبارئ الثبيتي",
+  "photo": "icons/r/18.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "Unknown authorUnknown author",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Abdulbari_ath-Thubaity_delivering_sermon_at_Prophet's_Mosque_Medina.jpg"
+ },
+ {
+  "code": "abdulbari-muhammad/r1",
+  "name": "عبدالبارئ محمد",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server12.mp3quran.net/bari/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالبارئ محمد",
+  "motif": 1
+ },
+ {
+  "code": "abdulbadi-ghailan/r1",
+  "name": "عبدالبديع غيلان",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/A-Ghailan/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالبديع غيلان",
+  "motif": 7
+ },
+ {
+  "code": "abdulrahman-shahat/r1",
+  "name": "عبدالرحمن الشحات",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/a_alshahhat/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالرحمن الشحات",
+  "motif": 15
+ },
+ {
+  "code": "abdulrahman-oosi/r1",
+  "name": "عبدالرحمن العوسي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/aloosi/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالرحمن العوسي",
+  "photo": "icons/p/27.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20%D8%A7%D9%84%D8%B9%D9%88%D8%B3%D9%8A.jpg"
+ },
+ {
+  "code": "abdulrahman-majed/r1",
+  "name": "عبدالرحمن الماجد",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server10.mp3quran.net/a_majed/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالرحمن الماجد",
+  "motif": 14
+ },
+ {
+  "code": "abdulrahman-badr/r1",
+  "name": "عبدالرحمن بن عبدالرزاق البدر",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/A-AlBadr/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالرحمن بن عبدالرزاق البدر",
+  "motif": 2
+ },
+ {
+  "code": "abdulrasheed-sufi/r3",
+  "name": "عبدالرشيد صوفي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/soufi/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالرشيد صوفي",
+  "motif": 4
+ },
+ {
+  "code": "abdulaziz-ahmad/r1",
+  "name": "عبدالعزيز الأحمد",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server11.mp3quran.net/a_ahmed/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالعزيز الأحمد",
+  "photo": "icons/r/41.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "Ayman dhū alghiná",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:صورة_شخصية_عبد_العزيز_الأحمد.jpg"
+ },
+ {
+  "code": "abdulaziz-turki/r1",
+  "name": "عبدالعزيز التركي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/a_turki/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالعزيز التركي",
+  "motif": 4
+ },
+ {
+  "code": "abdulaziz-zahrani/r1",
+  "name": "عبدالعزيز الزهراني",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server9.mp3quran.net/zahrani/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالعزيز الزهراني",
+  "motif": 9
+ },
+ {
+  "code": "abdulkareem-hazmi/r1",
+  "name": "عبدالكريم الحازمي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/a_alhazmi/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالكريم الحازمي",
+  "motif": 10
+ },
+ {
+  "code": "abdullah-buaijan/r1",
+  "name": "عبدالله البعيجان",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/buajan/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالله البعيجان",
+  "photo": "icons/r/19.jpg",
+  "photoLic": "CC0",
+  "photoBy": "ثورة صرمان 2025",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Abdullah_Al-Baijan.jpg"
+ },
+ {
+  "code": "abdullah-khalaf/r1",
+  "name": "عبدالله الخلف",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server14.mp3quran.net/khalf/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالله الخلف",
+  "motif": 4
+ },
+ {
+  "code": "abdullah-qarafi/r1",
+  "name": "عبدالله القرافي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/a_alqrafi/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالله القرافي",
+  "motif": 14
+ },
+ {
+  "code": "abdullah-kandari/r1",
+  "name": "عبدالله الكندري",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server10.mp3quran.net/Abdullahk/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالله الكندري",
+  "photo": "icons/p/28.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D9%83%D9%86%D8%AF%D8%B1%D9%8A.jpg"
+ },
+ {
+  "code": "abdullah-matrood/r1",
+  "name": "عبدالله المطرود",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/mtrod/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالله المطرود",
+  "photo": "icons/r/20.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "Unknown authorUnknown author",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Abdullah_Al_Matroud.jpg"
+ },
+ {
+  "code": "abdullah-mousa/r1",
+  "name": "عبدالله الموسى",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server14.mp3quran.net/mousa/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالله الموسى",
+  "motif": 15
+ },
+ {
+  "code": "abdullah-basfar/r1",
+  "name": "عبدالله بصفر",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/bsfr/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالله بصفر",
+  "motif": 10
+ },
+ {
+  "code": "abdullah-khayyat/r1",
+  "name": "عبدالله خياط",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server12.mp3quran.net/kyat/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالله خياط",
+  "motif": 13
+ },
+ {
+  "code": "abdullah-abdal/r1",
+  "name": "عبدالله عبدل",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/a_abdl/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالله عبدل",
+  "motif": 11
+ },
+ {
+  "code": "abdullah-ghailan/r1",
+  "name": "عبدالله غيلان",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/gulan/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالله غيلان",
+  "photo": "icons/p/29.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D8%BA%D9%8A%D9%84%D8%A7%D9%86.jpg"
+ },
+ {
+  "code": "abdullah-kamel/r1",
+  "name": "عبدالله كامل",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/kamel/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالله كامل",
+  "motif": 11
+ },
+ {
+  "code": "abdulmohsen-harthi/r1",
+  "name": "عبدالمحسن الحارثي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/mohsin_harthi/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالمحسن الحارثي",
+  "motif": 1
+ },
+ {
+  "code": "abdulmohsen-obaikan/r1",
+  "name": "عبدالمحسن العبيكان",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server12.mp3quran.net/obk/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالمحسن العبيكان",
+  "photo": "icons/p/30.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%85%D8%AD%D8%B3%D9%86%20%D8%A7%D9%84%D8%B9%D8%A8%D9%8A%D9%83%D8%A7%D9%86.jpg"
+ },
+ {
+  "code": "abdulmohsen-qasim/r1",
+  "name": "عبدالمحسن القاسم",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/qasm/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالمحسن القاسم",
+  "photo": "icons/r/21.jpg",
+  "photoLic": "CC0",
+  "photoBy": "IbrahimRuzi",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%85%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85.jpg"
+ },
+ {
+  "code": "abdulhadi-kanakeri/r1",
+  "name": "عبدالهادي أحمد كناكري",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/kanakeri/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالهادي أحمد كناكري",
+  "photo": "icons/r/31.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "Radwanadeen",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kanakery.tif"
+ },
+ {
+  "code": "abdulwadood-haneef/r1",
+  "name": "عبدالودود حنيف",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/wdod/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالودود حنيف",
+  "motif": 12
+ },
+ {
+  "code": "abdulwali-arkani/r1",
+  "name": "عبدالولي الأركاني",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/arkani/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عبدالولي الأركاني",
+  "motif": 3
+ },
+ {
+  "code": "ali-jaber/r1",
+  "name": "علي جابر",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server11.mp3quran.net/a_jbr/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "علي جابر",
+  "photo": "icons/r/33.jpg",
+  "photoLic": "CC0",
+  "photoBy": "Engalali9",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:الشيخ_علي_جابر.png"
+ },
+ {
+  "code": "alijon-hamdan/r1",
+  "name": "عليجان قوري حمدان",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/Alijon/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عليجان قوري حمدان",
+  "photo": "icons/r/36.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "Ulugbek tiu",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Alijon_qori.png"
+ },
+ {
+  "code": "imad-hafez/r1",
+  "name": "عماد زهير حافظ",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/hafz/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عماد زهير حافظ",
+  "photo": "icons/r/32.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "ESABOM",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:الشيخ_عماد_زهير_حافظ.jpg"
+ },
+ {
+  "code": "omar-duraiwiz/r1",
+  "name": "عمر الدريويز",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/darweez/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عمر الدريويز",
+  "motif": 2
+ },
+ {
+  "code": "issa-sanankoua/r1",
+  "name": "عيسى عمر سناكو",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/i_sanankoua/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "عيسى عمر سناكو",
+  "motif": 1
+ },
+ {
+  "code": "fouad-khamiri/r1",
+  "name": "فؤاد الخامري",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/f_khamery/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "فؤاد الخامري",
+  "photo": "icons/p/32.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%81%D8%A4%D8%A7%D8%AF%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B1%D9%8A.jpg"
+ },
+ {
+  "code": "fares-abbad/r1",
+  "name": "فارس عباد",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/frs_a/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "فارس عباد",
+  "photo": "icons/p/33.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%81%D8%A7%D8%B1%D8%B3%20%D8%B9%D8%A8%D8%A7%D8%AF.jpg"
+ },
+ {
+  "code": "faisal-hajri/r1",
+  "name": "فيصل الهاجري",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/f_hajry/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "فيصل الهاجري",
+  "motif": 15
+ },
+ {
+  "code": "majed-zamil/r1",
+  "name": "ماجد الزامل",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server9.mp3quran.net/zaml/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "ماجد الزامل",
+  "photo": "icons/p/34.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%85%D8%A7%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B2%D8%A7%D9%85%D9%84.jpg"
+ },
+ {
+  "code": "malallah-jaber/r1",
+  "name": "مال الله عبدالرحمن الجابر",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/mal-allah_jaber/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "مال الله عبدالرحمن الجابر",
+  "motif": 6
+ },
+ {
+  "code": "maher-muaiqly/r3",
+  "name": "ماهر المعيقلي",
+  "latin": "",
+  "style": "mujawwad",
+  "timings": true,
+  "base": "https://server12.mp3quran.net/maher/Almusshaf-Al-Mojawwad/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "ماهر المعيقلي",
+  "photo": "icons/r/07.jpg",
+  "photoLic": "CC BY-SA 3.0",
+  "photoBy": "وليد أيوب",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Maher_Al_Mueaqly.png"
+ },
+ {
+  "code": "maher-shakhashiro/r1",
+  "name": "ماهر شخاشيرو",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server10.mp3quran.net/shaksh/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "ماهر شخاشيرو",
+  "photo": "icons/p/35.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%85%D8%A7%D9%87%D8%B1%20%D8%B4%D8%AE%D8%A7%D8%B4%D9%8A%D8%B1%D9%88.jpg"
+ },
+ {
+  "code": "muhammad-ayyub/r2",
+  "name": "محمد أيوب",
+  "latin": "",
+  "style": "featured",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/ayyoub2/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمد أيوب",
+  "photo": "icons/p/36.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%85%D8%AD%D9%85%D8%AF%20%D8%A3%D9%8A%D9%88%D8%A8.jpg"
+ },
+ {
+  "code": "muhammad-bukhait/r1",
+  "name": "محمد البخيت",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server14.mp3quran.net/bukheet/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمد البخيت",
+  "motif": 3
+ },
+ {
+  "code": "muhammad-zubaidi/r1",
+  "name": "محمد الزبيدي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/M-AlZubaidi/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمد الزبيدي",
+  "motif": 9
+ },
+ {
+  "code": "muhammad-tablawi/r2",
+  "name": "محمد الطبلاوي",
+  "latin": "",
+  "style": "mujawwad",
+  "timings": true,
+  "base": "https://server12.mp3quran.net/tblawi/Al-Mojawwad/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمد الطبلاوي",
+  "motif": 4
+ },
+ {
+  "code": "muhammad-faqih/r1",
+  "name": "محمد الفقيه",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/M_Alfaqih/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمد الفقيه",
+  "motif": 2
+ },
+ {
+  "code": "muhammad-luhaidan/r1",
+  "name": "محمد اللحيدان",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/lhdan/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمد اللحيدان",
+  "photo": "icons/p/37.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D9%84%D8%AD%D9%8A%D8%AF%D8%A7%D9%86.jpg"
+ },
+ {
+  "code": "muhammad-muhaisni/r1",
+  "name": "محمد المحيسني",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server11.mp3quran.net/mhsny/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمد المحيسني",
+  "photo": "icons/p/38.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B3%D9%86%D9%8A.jpg"
+ },
+ {
+  "code": "muhammad-burhaji/r1",
+  "name": "محمد برهجي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/M_Burhaji/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمد برهجي",
+  "motif": 5
+ },
+ {
+  "code": "muhammad-jibreel/r1",
+  "name": "محمد جبريل",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/jbrl/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمد جبريل",
+  "photo": "icons/r/37.jpg",
+  "photoLic": "CC BY 3.0",
+  "photoBy": "Alhidaya Croydon",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Qari_Muhammad_Jebril,_Ramadan_2019.png"
+ },
+ {
+  "code": "muhammad-khalil/r1",
+  "name": "محمد خليل القارئ",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/m_qari/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمد خليل القارئ",
+  "photo": "icons/p/39.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A6.jpg"
+ },
+ {
+  "code": "muhammad-shareef/r1",
+  "name": "محمد رشاد الشريف",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server10.mp3quran.net/rashad/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمد رشاد الشريف",
+  "photo": "icons/p/40.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%85%D8%AD%D9%85%D8%AF%20%D8%B1%D8%B4%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81.jpg"
+ },
+ {
+  "code": "muhammad-shah/r1",
+  "name": "محمد صالح عالم شاه",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server12.mp3quran.net/shah/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمد صالح عالم شاه",
+  "motif": 5
+ },
+ {
+  "code": "muhammad-minshawi/r3",
+  "name": "محمد صديق المنشاوي",
+  "latin": "",
+  "style": "muallim",
+  "timings": false,
+  "base": "https://server10.mp3quran.net/minsh/Almusshaf-Al-Mo-lim/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمد صديق المنشاوي",
+  "photo": "icons/r/01.jpg",
+  "photoLic": "Public domain",
+  "photoBy": "Unknown authorUnknown author",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Elminshwey.jpg"
+ },
+ {
+  "code": "muhammad-minshawi/r4",
+  "name": "محمد صديق المنشاوي",
+  "latin": "",
+  "style": "archival",
+  "timings": true,
+  "base": "https://server10.mp3quran.net/minsh1387/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمد صديق المنشاوي",
+  "photo": "icons/r/01.jpg",
+  "photoLic": "Public domain",
+  "photoBy": "Unknown authorUnknown author",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Elminshwey.jpg"
+ },
+ {
+  "code": "muhammad-abdulkareem/r1",
+  "name": "محمد عبدالكريم",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server12.mp3quran.net/m_krm/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمد عبدالكريم",
+  "motif": 6
+ },
+ {
+  "code": "muhammad-khan/r1",
+  "name": "محمد عثمان خان",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/khan/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمد عثمان خان",
+  "photo": "icons/p/41.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%85%D8%AD%D9%85%D8%AF%20%D8%B9%D8%AB%D9%85%D8%A7%D9%86%20%D8%AE%D8%A7%D9%86.jpg"
+ },
+ {
+  "code": "mahmoud-rifai/r1",
+  "name": "محمود الرفاعي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server11.mp3quran.net/mrifai/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمود الرفاعي",
+  "photo": "icons/p/42.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%85%D8%AD%D9%85%D9%88%D8%AF%20%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A.jpg"
+ },
+ {
+  "code": "mahmoud-harfoush/r1",
+  "name": "محمود حرفوش",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/M-Harfoush/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمود حرفوش",
+  "motif": 9
+ },
+ {
+  "code": "mahmoud-husary/r2",
+  "name": "محمود خليل الحصري",
+  "latin": "",
+  "style": "mujawwad",
+  "timings": true,
+  "base": "https://server13.mp3quran.net/husr/Almusshaf-Al-Mojawwad/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمود خليل الحصري",
+  "photo": "icons/r/02.jpg",
+  "photoLic": "Public domain",
+  "photoBy": "Zubairkhan1",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Hussary.jpg"
+ },
+ {
+  "code": "mahmoud-abdulhakam/r1",
+  "name": "محمود عبدالحكم",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/m_abdelhakam/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمود عبدالحكم",
+  "motif": 5
+ },
+ {
+  "code": "mahmoud-banna/r2",
+  "name": "محمود علي البنا",
+  "latin": "",
+  "style": "mujawwad",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/bna/Almusshaf-Al-Mojawwad/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "محمود علي البنا",
+  "photo": "icons/r/25.jpg",
+  "photoLic": "Public domain",
+  "photoBy": "غير معروف",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:President_Sadat_welcomes_Sheikh_Mahmoud_Ali_al-Banna_at_a_religious_celebration.jpg"
+ },
+ {
+  "code": "mukhtar-haj/r1",
+  "name": "مختار الحاج",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/mukhtar_haj/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "مختار الحاج",
+  "photo": "icons/r/42.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "Mukhtar-alhaaj",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:القارئ_الشيخ_مختار_الحاج.jpg"
+ },
+ {
+  "code": "mustafa-ismail/r2",
+  "name": "مصطفى إسماعيل",
+  "latin": "",
+  "style": "mujawwad",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/mustafa/Almusshaf-Al-Mojawwad/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "مصطفى إسماعيل",
+  "photo": "icons/r/24.jpg",
+  "photoLic": "Public domain",
+  "photoBy": "غير معروف",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Mustafa_Ismail_(1).jpg"
+ },
+ {
+  "code": "mustafa-lahouni/r1",
+  "name": "مصطفى اللاهوني",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/lahoni/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "مصطفى اللاهوني",
+  "photo": "icons/p/43.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%A7%D9%84%D9%84%D8%A7%D9%87%D9%88%D9%86%D9%8A.jpg"
+ },
+ {
+  "code": "mustafa-azzawi/r1",
+  "name": "مصطفى رعد العزاوي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/ra3ad/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "مصطفى رعد العزاوي",
+  "motif": 9
+ },
+ {
+  "code": "moeedh-harthi/r1",
+  "name": "معيض الحارثي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/harthi/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "معيض الحارثي",
+  "motif": 8
+ },
+ {
+  "code": "muftah-saltani/r3",
+  "name": "مفتاح السلطني",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server14.mp3quran.net/muftah_sultany/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "مفتاح السلطني",
+  "photo": "icons/p/44.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%85%D9%81%D8%AA%D8%A7%D8%AD%20%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D9%86%D9%8A.jpg"
+ },
+ {
+  "code": "mansour-salimi/r1",
+  "name": "منصور السالمي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server14.mp3quran.net/mansor/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "منصور السالمي",
+  "photo": "icons/r/43.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "Sarah owis",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Mansurahsalme.jpg"
+ },
+ {
+  "code": "musa-bilal/r1",
+  "name": "موسى بلال",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server11.mp3quran.net/bilal/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "موسى بلال",
+  "photo": "icons/p/45.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%85%D9%88%D8%B3%D9%89%20%D8%A8%D9%84%D8%A7%D9%84.jpg"
+ },
+ {
+  "code": "nasser-asfour/r1",
+  "name": "ناصر العصفور",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server14.mp3quran.net/alosfor/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "ناصر العصفور",
+  "motif": 14
+ },
+ {
+  "code": "nasser-qatami/r1",
+  "name": "ناصر القطامي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/qtm/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "ناصر القطامي",
+  "photo": "icons/r/22.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "Ayman dhū alghiná",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D9%86%D8%A7%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D9%85%D9%8A.jpg"
+ },
+ {
+  "code": "nasser-majed/r1",
+  "name": "ناصر الماجد",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server14.mp3quran.net/nasser_almajed/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "ناصر الماجد",
+  "motif": 6
+ },
+ {
+  "code": "nabil-rifai/r1",
+  "name": "نبيل الرفاعي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server9.mp3quran.net/nabil/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "نبيل الرفاعي",
+  "photo": "icons/p/46.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%86%D8%A8%D9%8A%D9%84%20%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A.jpg"
+ },
+ {
+  "code": "nadhir-maliki/r1",
+  "name": "نذير المالكي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/nathier/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "نذير المالكي",
+  "motif": 13
+ },
+ {
+  "code": "neama-hassan/r1",
+  "name": "نعمة الحسان",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/namh/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "نعمة الحسان",
+  "motif": 9
+ },
+ {
+  "code": "hashim-abudalal/r1",
+  "name": "هاشم أبو دلال",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/h_abudalal/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "هاشم أبو دلال",
+  "motif": 8
+ },
+ {
+  "code": "hani-rifai/r1",
+  "name": "هاني الرفاعي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/hani/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "هاني الرفاعي",
+  "photo": "icons/p/47.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%87%D8%A7%D9%86%D9%8A%20%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A.jpg"
+ },
+ {
+  "code": "haitham-dukhain/r1",
+  "name": "هيثم الدخين",
+  "latin": "",
+  "style": "featured",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/h_dukhain/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "هيثم الدخين",
+  "motif": 13
+ },
+ {
+  "code": "wadee-yamani/r1",
+  "name": "وديع اليمني",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server6.mp3quran.net/wdee3/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "وديع اليمني",
+  "motif": 1
+ },
+ {
+  "code": "yasser-qurashi/r1",
+  "name": "ياسر القرشي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server9.mp3quran.net/qurashi/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "ياسر القرشي",
+  "photo": "icons/p/48.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%8A%D8%A7%D8%B3%D8%B1%20%D8%A7%D9%84%D9%82%D8%B1%D8%B4%D9%8A.jpg"
+ },
+ {
+  "code": "yasser-salama/r1",
+  "name": "ياسر سلامة",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server12.mp3quran.net/salamah/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "ياسر سلامة",
+  "photo": "icons/p/49.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%8A%D8%A7%D8%B3%D8%B1%20%D8%B3%D9%84%D8%A7%D9%85%D8%A9.jpg"
+ },
+ {
+  "code": "yahya-hawwa/r1",
+  "name": "يحيى حوا",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server12.mp3quran.net/yahya/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "يحيى حوا",
+  "photo": "icons/r/34.jpg",
+  "photoLic": "CC BY-SA 4.0",
+  "photoBy": "Kouider bounama",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:يحيى_حوى.jpg"
+ },
+ {
+  "code": "yousef-shoaey/r1",
+  "name": "يوسف الشويعي",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server9.mp3quran.net/yousef/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "يوسف الشويعي",
+  "photo": "icons/p/50.jpg",
+  "photoBy": "tvquran.com",
+  "photoLic": "",
+  "photoPage": "https://tvquran.com/uploads/authors/images/%D9%8A%D9%88%D8%B3%D9%81%20%D8%A7%D9%84%D8%B4%D9%88%D9%8A%D8%B9%D9%8A.jpg"
+ },
+ {
+  "code": "yousef-aidarous/r1",
+  "name": "يوسف العيدروس",
+  "latin": "",
+  "style": "featured",
+  "timings": true,
+  "base": "https://server16.mp3quran.net/Y_ALaidroos/Rewayat-Hafs-A-n-Assem/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "يوسف العيدروس",
+  "motif": 12
+ },
+ {
+  "code": "yousef-ahmad/r1",
+  "name": "يوسف بن نوح أحمد",
+  "latin": "",
+  "style": "murattal",
+  "timings": true,
+  "base": "https://server8.mp3quran.net/noah/",
+  "files": {
+   "original": "{surah:03d}.mp3"
+  },
+  "famous": false,
+  "label": "يوسف بن نوح أحمد",
+  "motif": 1
+ }
+]
