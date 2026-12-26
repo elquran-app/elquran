@@ -82,6 +82,89 @@
     return 'بعد ' + ar(m) + ' د';
   }
 
+   Everything here works with no network: the times are computed locally and the
+   adhan file travels inside the app at audio/adhan.mp3. */
+(function () {
+  var AR = '٠١٢٣٤٥٦٧٨٩';
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR.charAt(+d); }); }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+
+  var NAMES = { fajr: 'الفجر', sunrise: 'الشروق', dhuhr: 'الظهر', asr: 'العصر', maghrib: 'المغرب', isha: 'العشاء' };
+  var PRAYERS = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'];
+
+  var CFG_KEY = 'adhanCfg';
+  /* The adhan recordings. Every one is a complete call, free to use, and the
+     licence and source of each is printed in the app under the picker. */
+  var MUEZZINS = [
+    { id: 'harak', name: 'عبد الناصر حرك', where: 'مصر', file: 'audio/adhan.mp3',
+      licence: 'ملكية عامة (Public Domain Mark 1.0)',
+      source: 'archive.org/details/adhan-from-egypt-abdulnasser-harak' },
+    { id: 'afasy', name: 'مشاري راشد العفاسي', where: 'الكويت · أذان الفجر', file: 'audio/adhan-afasy.mp3',
+      licence: 'ملكية عامة (Public Domain Mark 1.0)',
+      source: 'archive.org/details/adhan.notifications' },
+    { id: 'suraihi', name: 'عبدالمجيد السريحي', where: 'مؤذن مسجد قباء · المدينة', file: 'audio/adhan-suraihi.mp3',
+      licence: 'ملكية عامة (Public Domain Mark 1.0)',
+      source: 'archive.org/details/zied_hadj_hassen1' },
+    { id: 'hamathani', name: 'ماجد الحمذاني', where: 'السعودية', file: 'audio/adhan-hamathani.mp3',
+      licence: 'ملكية عامة (Public Domain Mark 1.0)',
+      source: 'archive.org/details/adhan.notifications' }
+  ];
+  function muezzin(id) {
+    for (var i = 0; i < MUEZZINS.length; i++) if (MUEZZINS[i].id === id) return MUEZZINS[i];
+    return MUEZZINS[0];
+  }
+  function esc(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  var DEFAULT_CFG = {
+    on: { fajr: true, dhuhr: true, asr: true, maghrib: true, isha: true },
+    mode: 'adhan',         // 'adhan' = the full call, 'notify' = a short chime
+    muezzin: 'harak'       // which recording calls
+  };
+
+  function getCfg() {
+    try {
+      var raw = localStorage.getItem(CFG_KEY);
+      if (!raw) return JSON.parse(JSON.stringify(DEFAULT_CFG));
+      var c = JSON.parse(raw);
+      if (!c.on) c.on = {};
+      PRAYERS.forEach(function (p) { if (typeof c.on[p] !== 'boolean') c.on[p] = true; });
+      if (c.mode !== 'adhan' && c.mode !== 'notify') c.mode = 'adhan';
+      c.muezzin = muezzin(c.muezzin).id;
+      return c;
+    } catch (e) { return JSON.parse(JSON.stringify(DEFAULT_CFG)); }
+  }
+  function setCfg(c) { try { localStorage.setItem(CFG_KEY, JSON.stringify(c)); } catch (e) {} pushToShell(); }
+
+  /* the packaged shell reads this and schedules the phone-level notification */
+  function pushToShell() {
+    var c = getCfg();
+    var times = {};
+    try {
+      var t = window.PrayerTimes.timesFor(new Date());
+      PRAYERS.forEach(function (p) { times[p] = t[p].toISOString(); });
+    } catch (e) {}
+    var payload = { times: times, audio: adhanSrc(), adhanFile: adhanSrc(), mode: c.mode, on: c.on, tz: 'Africa/Cairo' };
+    try { if (window.AndroidBridge && window.AndroidBridge.setAdhan) window.AndroidBridge.setAdhan(JSON.stringify(payload)); } catch (e) {}
+    try { window.dispatchEvent(new CustomEvent('adhan-config', { detail: payload })); } catch (e) {}
+    return payload;
+  }
+
+  function clock(d) {
+    var h = d.getHours(), m = d.getMinutes();
+    var suffix = h < 12 ? 'ص' : 'م';
+    var h12 = h % 12; if (h12 === 0) h12 = 12;
+    return ar(h12) + ':' + ar(pad2(m)) + ' ' + suffix;
+  }
+
+  function untilText(ms) {
+    var mins = Math.max(0, Math.round(ms / 60000));
+    var h = Math.floor(mins / 60), m = mins % 60;
+    if (h > 0) return 'بعد ' + ar(h) + ' س ' + ar(m) + ' د';
+    return 'بعد ' + ar(m) + ' د';
+  }
+
   /* ---------- sound ---------- */
   var audio = null;
   function adhanSrc() { return muezzin(getCfg().muezzin).file; }
@@ -120,6 +203,82 @@
     } catch (e) {}
   }
 
+
+  /* ---------- system notifications, where the browser allows them ----------
+     A page cannot wake a closed browser: there is no push server behind this app,
+     and Android freezes a background tab exactly the way it froze the app. So a
+     notification goes out while the page is alive - open, or a background tab -
+     and nothing is posted when the tab is gone. On Android the notification must
+     come from the service worker: the page's own Notification constructor throws
+     there. The window is 5 minutes, because a background tab's timer is throttled
+     to about once a minute and a 60 second window would be missed. */
+  var NOTIFIED_KEY = 'adhanNotified';
+  var NOTIFY_WINDOW_MS = 5 * 60000;
+
+  function notifySupported() {
+    try { return typeof Notification !== 'undefined' && !!Notification; } catch (e) { return false; }
+  }
+  function notifyPermission() {
+    try { return notifySupported() ? Notification.permission : 'unsupported'; } catch (e) { return 'unsupported'; }
+  }
+  function askNotifyPermission(cb) {
+    if (!notifySupported()) { if (cb) cb('unsupported'); return; }
+    try {
+      var r = Notification.requestPermission(function (s) { if (cb) cb(s); });
+      if (r && r.then) r.then(function (s) { if (cb) cb(s); });
+    } catch (e) { if (cb) cb('denied'); }
+  }
+  function postNotification(title, body, tag) {
+    if (notifyPermission() !== 'granted') return false;
+    var opts = {
+      body: body,
+      tag: tag,
+      icon: 'icons/icon-192.png',
+      badge: 'icons/icon-192.png',
+      requireInteraction: true,
+      vibrate: [300, 120, 300],
+      data: { url: (typeof location !== 'undefined' ? location.href : './') }
+    };
+    function plain() { try { new Notification(title, opts); } catch (e) {} }
+    try {
+      if (navigator.serviceWorker && navigator.serviceWorker.getRegistration) {
+        navigator.serviceWorker.getRegistration().then(function (reg) {
+          if (reg && reg.showNotification) {
+            try { reg.showNotification(title, opts); } catch (e) { plain(); }
+          } else {
+            plain();
+          }
+        }).catch(plain);
+        return true;
+      }
+    } catch (e) {}
+    plain();
+    return true;
+  }
+  function notifiedState(today) {
+    var s = null;
+    try { s = JSON.parse(localStorage.getItem(NOTIFIED_KEY) || 'null'); } catch (e) { s = null; }
+    if (!s || s.day !== today) s = { day: today, fired: {} };
+    return s;
+  }
+  /* one notification per prayer per Cairo day, and only if the page is awake at the time */
+  function tickNotify() {
+    var now = new Date();
+    var c = window.PrayerTimes.cairoDate(now);
+    var today = c.y + '-' + c.m + '-' + c.d;
+    var s = notifiedState(today);
+    var t = window.PrayerTimes.timesFor(now);
+    var cfg = getCfg();
+    PRAYERS.forEach(function (p) {
+      if (!cfg.on[p] || s.fired[p]) return;
+      var diff = now - t[p];
+      if (diff < 0 || diff > NOTIFY_WINDOW_MS) return;
+      s.fired[p] = 1;
+      postNotification('أذان ' + NAMES[p], 'حان الآن وقت ' + NAMES[p] + ' · ' + clock(t[p]), 'adhan-' + p);
+    });
+    try { localStorage.setItem(NOTIFIED_KEY, JSON.stringify(s)); } catch (e) {}
+  }
+
   /* ---------- the scheduler: fires while the app is open ---------- */
   var lastFired = '';
   function tick() {
@@ -136,6 +295,7 @@
         if (cfg.mode === 'adhan') playAdhan(); else chime();
       }
     });
+    tickNotify();
   }
 
   /* ---------- the screen ---------- */
@@ -226,6 +386,29 @@
     };
     s.appendChild(test);
 
+    /* the browser notification switch. The Android shell has no Notification API,
+       so this whole block stays invisible inside the app. */
+    if (notifySupported()) {
+      var sec4 = el('div', 'adhan-sec');
+      sec4.appendChild(el('div', 'as-h', 'التنبيه على التليفون'));
+      var perm = notifyPermission();
+      var nb;
+      if (perm === 'granted') {
+        nb = el('button', 'adhan-test', 'التنبيهات مفعّلة · جرّبي');
+        nb.onclick = function () {
+          postNotification('تنبيه تجربة', 'التنبيهات شغالة على المتصفح. الأذان هيوصلك مع الصلوات الخمس والتطبيق مفتوح.', 'adhan-test');
+        };
+      } else if (perm === 'denied') {
+        nb = el('button', 'adhan-test', 'التنبيهات مقفولة من إعدادات المتصفح');
+        nb.disabled = true;
+      } else {
+        nb = el('button', 'adhan-test', 'فعّلي التنبيهات');
+        nb.onclick = function () { askNotifyPermission(function () { render(); }); };
+      }
+      sec4.appendChild(nb);
+      s.appendChild(sec4);
+    }
+
     var foot = el('div', 'adhan-foot');
     var credits = '<div class="adhan-credits">' + MUEZZINS.map(function (m) {
       return '<div class="ac-row"><b>' + esc(m.name) + '</b> · ' + esc(m.licence) +
@@ -246,6 +429,7 @@
   setTimeout(function () { pushToShell(); }, 2500);
 
   window.Adhan = { view: view, getCfg: getCfg, setCfg: setCfg, play: playAdhan, stop: stopAdhan, config: pushToShell,
+    tick: tickNotify, notifyPermission: notifyPermission, askNotify: askNotifyPermission,
     muezzins: MUEZZINS, muezzin: function () { return getCfg().muezzin; },
     times: function () { return window.PrayerTimes.timesFor(new Date()); } };
 })();
