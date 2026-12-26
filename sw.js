@@ -1,5 +1,5 @@
 /* service worker — network-first shell so a new deploy lands on the next open */
-var VERSION = 'quran-3c20e768e3';
+var VERSION = 'quran-20261226a';
 var SHELL = [
   './',
   'index.html',
@@ -343,6 +343,19 @@ function adhanFromCache(req) {
     });
   });
 }
+
+/* tapping a prayer notification brings the app back to the front instead of opening a second copy */
+self.addEventListener('notificationclick', function (e) {
+  try { e.notification.close(); } catch (err) {}
+  var target = (e.notification.data && e.notification.data.url) || './';
+  e.waitUntil(clients.matchAll({ type: 'window', includeUncontrolled: true }).then(function (list) {
+    for (var i = 0; i < list.length; i++) {
+      var w = list[i];
+      if (w.url && w.url.indexOf(self.registration.scope) === 0 && 'focus' in w) return w.focus();
+    }
+    if (clients.openWindow) return clients.openWindow(target);
+  }));
+});
 
 self.addEventListener('fetch', function (e) {
   var req = e.request;
